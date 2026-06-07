@@ -1,0 +1,8 @@
+.gradle/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+*.log
+device-*.png
